@@ -1,7 +1,7 @@
 # WebStorm OldTale Dark — https://github.com/briginas/webstorm-oldtale-dark-theme
 mode = "dark"
 
-accent = "#3574f0"
+accent = "#AD6866"
 hyprland_active_border = "#AD6866"
 selection = "#322e32"
 muted = "#6f737a"
